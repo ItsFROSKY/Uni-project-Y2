@@ -1,5 +1,7 @@
 #include <iostream>
 #include <string>
+#include <unordered_map>
+
 using namespace std;
 
 class person{
@@ -13,7 +15,7 @@ public:
   }
  
  void withdraw(int num){
-  if (withdraw <= balance)
+  if (num <= balance)
   balance -= num;
   }
   
