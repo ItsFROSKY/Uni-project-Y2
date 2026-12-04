@@ -1,0 +1,35 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class person{
+ int balance;
+ int id;
+ string name;
+ bool admin;
+public:
+ void depoist(int num){
+  balance += num;
+  }
+ 
+ void withdraw(int num){
+  if (withdraw <= balance)
+  balance -= num;
+  }
+  
+ void give(int ID, int num){
+  
+  
+  }
+ 
+ 
+ 
+ 
+ 
+ };
+
+int main () {
+ 
+ 
+return 0; 
+}
