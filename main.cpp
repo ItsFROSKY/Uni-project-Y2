@@ -4,7 +4,7 @@
 
 using namespace std;
 
-class person{
+class Bankaccount{
  int balance;
  int id;
  string name;
@@ -20,6 +20,7 @@ public:
   }
   
  void give(int ID, int num){
+
   
   
   }
