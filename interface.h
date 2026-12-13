@@ -1,8 +1,11 @@
 #include "classes.h"
 
-void mainMenu(Bankaccount& account) {
-    while (true) {
-        cout << "Welcome to the bank account management system!" << endl << "Please select an option:" << endl;
+void mainMenu(Bankaccount &account)
+{
+    while (true)
+    {
+        cout << "Welcome to the bank account management system!" << endl
+             << "Please select an option:" << endl;
         cout << "1. Create a new account" << endl;
         cout << "2. deposit money" << endl;
         cout << "3. withdraw money" << endl;
@@ -16,8 +19,10 @@ void mainMenu(Bankaccount& account) {
         int option;
         cin >> option;
 
-        switch (option) {
-        case 1: {
+        switch (option)
+        {
+        case 1:
+        {
             string newName, newPass;
             int newBalance;
             cout << "Enter account name: ";
@@ -27,8 +32,10 @@ void mainMenu(Bankaccount& account) {
             cout << "Enter initial balance: ";
             cin >> newBalance;
             Bankaccount newAccount(newBalance, newName, newPass);
-            cout << "New account created with ID: " << newAccount.getID() << endl;
+            cout << "New account created with ID: ";
+            newAccount.getID();
             break;
+        }
         }
     }
 }

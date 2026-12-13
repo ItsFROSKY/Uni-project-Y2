@@ -1,7 +1,9 @@
+#pragma once
 #include <iostream>
 #include <string>
 #include <unordered_map>
 using namespace std;
+
 
 class admin;
 
@@ -15,7 +17,9 @@ class Bankaccount {
     static inline unordered_map<int, Bankaccount*> map;
 
 public:
-    friend bool isNullPtr(Bankaccount* p);
+
+friend bool isNullPtr(Bankaccount* p);
+friend class admin;
 
     Bankaccount() {
         balance = 0; id = LastIDnum; name = "none"; password = "password"; lock = false; map.emplace(id, this);
@@ -99,11 +103,13 @@ public:
         lock = false;
     } //unlock the account
 
+    void getID() {
+        cout << "account ID: " << id << endl;
+    } //display the account ID
+
     ~Bankaccount() {
         map.erase(id);
     } //clean up the map
-
-    friend class admin;
 };
 
 bool isNullPtr(Bankaccount* p) {
